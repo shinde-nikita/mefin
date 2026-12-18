@@ -1,0 +1,8 @@
+name = "mefin"
+pages_build_output_dir = "dist"
+compatibility_date = "2024-09-23"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mefin-db"
+database_id = "872265ae-79c9-48a8-aab7-1e3655f8efea"

@@ -1,0 +1,10 @@
+node_modules
+dist
+.vscode
+.DS_Store
+*.local
+.wrangler
+_worker.bundle
+.dev.vars
+.env
+.env.*
